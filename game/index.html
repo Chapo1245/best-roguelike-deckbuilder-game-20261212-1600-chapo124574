@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EMBERFUSE — cards that fuse and evolve</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<div id="stage">
+  <header id="topbar">
+    <div id="logo">EMBER<span>FUSE</span></div>
+    <div class="stat" id="stat-hp"><label>HERO HP</label><b id="hp-num">60/60</b>
+      <div class="bar"><div id="hp-fill"></div></div></div>
+    <div class="stat" id="stat-gold"><label>GOLD</label><b id="gold-num">0</b></div>
+    <div class="stat" id="stat-floor"><label>FLOOR</label><b id="floor-num">1 / 7</b></div>
+    <div class="stat" id="stat-deck"><label>DECK</label><b id="deck-num">10 cards</b></div>
+    <button id="btn-map" title="View the map (M)">MAP</button>
+    <button id="btn-deck" title="View your deck (D)">DECK</button>
+    <button id="btn-help" title="How to play (H)">?</button>
+  </header>
+
+  <main id="screen"></main>
+
+  <footer id="hintbar">Click a card to play it &middot; keys 1-5 play &middot; <b>F</b> fuse two same-element cards &middot; <b>E</b> end turn &middot; <b>M</b> map</footer>
+</div>
+<div id="toast"></div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
